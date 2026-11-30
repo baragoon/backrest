@@ -171,7 +171,7 @@ jobs:
 
       - name: Upload Installers to Release
         if: ${{ !inputs.snapshot }}
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           tag_name: ${{ inputs.tag }}
           files: |
@@ -244,7 +244,7 @@ jobs:
           path: "backrest_Darwin_${{ steps.arch.outputs.name }}.zip"
       - name: Upload to release
         if: ${{ !inputs.snapshot }}
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           tag_name: ${{ inputs.tag }}
           files: "backrest_Darwin_${{ steps.arch.outputs.name }}.zip"
