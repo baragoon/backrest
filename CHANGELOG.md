@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.18.2](https://github.com/baragoon/backrest/compare/v1.18.1...v1.18.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **workflow:** prevent duplicate releases by checking event name and actor ([a1a22a2](https://github.com/baragoon/backrest/commit/a1a22a2d7e926c8c307b3faaf643596da8c287d9))
+
 ## [1.18.1](https://github.com/baragoon/backrest/compare/v1.18.0...v1.18.1) (2026-12-01)
 
 
