@@ -117,6 +117,11 @@ In the scratch image, the operation fails rather than running at the original pr
 If overriding `PATH` in the scratch image, include `/bin` so Backrest can find
 `nice` and `ionice`.
 
+Local-clock schedules use the container's timezone, not the browser's. Set
+`TZ` to an IANA timezone such as `Europe/Helsinki`; Compose expressions like
+`${TZ:-UTC}` use UTC when `TZ` is unset or empty. The scratch image includes
+timezone data for named zones.
+
 ### Docker Compose
 
 ```yaml

@@ -1,6 +1,7 @@
 package protoutil_test
 
 import (
+	"os"
 	"testing"
 	"time"
 
@@ -236,6 +237,47 @@ func TestResolveScheduleClockZone(t *testing.T) {
 			require.NoError(t, err)
 			assert.Equal(t, 3, got.In(tt.zone).Hour(), "expected 03:00 in %v, got %v", tt.zone, got)
 			assert.Equal(t, 0, got.In(tt.zone).Minute())
+		})
+	}
+}
+
+func TestResolveScheduleImageTimezone(t *testing.T) {
+	if os.Getenv("BACKREST_TEST_IMAGE_TIMEZONE") != "1" {
+		t.Skip("requires the scratch image timezone test")
+	}
+
+	for _, tt := range []struct {
+		name  string
+		clock v1.Schedule_Clock
+		now   time.Time
+		want  time.Time
+	}{
+		{
+			name:  "winter",
+			clock: v1.Schedule_CLOCK_LOCAL,
+			now:   time.Date(2026, 1, 15, 0, 0, 0, 0, time.UTC),
+			want:  time.Date(2026, 1, 15, 1, 0, 0, 0, time.UTC),
+		},
+		{
+			name:  "summer",
+			clock: v1.Schedule_CLOCK_LOCAL,
+			now:   time.Date(2026, 7, 15, 0, 0, 0, 0, time.UTC),
+			want:  time.Date(2026, 7, 16, 0, 0, 0, 0, time.UTC),
+		},
+		{
+			name:  "UTC clock",
+			clock: v1.Schedule_CLOCK_UTC,
+			now:   time.Date(2026, 1, 15, 0, 0, 0, 0, time.UTC),
+			want:  time.Date(2026, 1, 15, 3, 0, 0, 0, time.UTC),
+		},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			got, err := protoutil.ResolveSchedule(&v1.Schedule{
+				Clock:    tt.clock,
+				Schedule: &v1.Schedule_Cron{Cron: "0 3 * * *"},
+			}, tt.now, tt.now)
+			require.NoError(t, err)
+			assert.True(t, got.Equal(tt.want), "got %v, want %v", got, tt.want)
 		})
 	}
 }

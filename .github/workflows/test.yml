@@ -17,6 +17,23 @@ on:
   workflow_dispatch:
 
 jobs:
+  test-scratch-timezone:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.27.4"
+      - name: Build scratch image
+        run: |
+          mkdir -p webui/dist "$RUNNER_TEMP/scratch-context/linux/amd64"
+          gzip -c /dev/null > webui/dist/index.html.gz
+          CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o "$RUNNER_TEMP/scratch-context/linux/amd64/backrest" ./cmd/backrest
+          CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o "$RUNNER_TEMP/scratch-context/linux/amd64/docker-entrypoint" ./cmd/docker-entrypoint
+          docker build -f Dockerfile.scratch -t backrest-scratch-timezone-test "$RUNNER_TEMP/scratch-context"
+      - name: Test scratch timezone scheduling
+        run: sh scripts/testing/test-scratch-timezone.sh backrest-scratch-timezone-test
+
   test-nix:
     runs-on: ubuntu-latest
     steps:
