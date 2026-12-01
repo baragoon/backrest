@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.18.1](https://github.com/baragoon/backrest/compare/v1.18.0...v1.18.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **workflow:** add permissions for issues in release workflow ([c073a60](https://github.com/baragoon/backrest/commit/c073a6046292c23c6c9ba953c1bdd4e51aaed5ce))
+
 ## [1.18.0](https://github.com/baragoon/backrest/compare/v1.17.1...v1.18.0) (2026-12-01)
 
 
