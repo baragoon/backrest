@@ -30,7 +30,7 @@ jobs:
           gzip -c /dev/null > webui/dist/index.html.gz
           CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o "$RUNNER_TEMP/scratch-context/linux/amd64/backrest" ./cmd/backrest
           CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o "$RUNNER_TEMP/scratch-context/linux/amd64/docker-entrypoint" ./cmd/docker-entrypoint
-          docker build -f Dockerfile.scratch -t backrest-scratch-timezone-test "$RUNNER_TEMP/scratch-context"
+          docker build -f "$GITHUB_WORKSPACE/Dockerfile.scratch" -t backrest-scratch-timezone-test "$RUNNER_TEMP/scratch-context"
       - name: Test scratch timezone scheduling
         run: sh scripts/testing/test-scratch-timezone.sh backrest-scratch-timezone-test
 
