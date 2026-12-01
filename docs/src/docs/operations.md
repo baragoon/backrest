@@ -70,6 +70,10 @@ Expressions that are syntactically valid but can never match a real date, such a
 | UTC           | UTC timezone wall-clock        | Cross-timezone coordination             |
 | Last Run Time | Relative to previous execution | Infrequent operations, preventing skips |
 
+Local-clock schedules use the timezone of the Backrest server, not the browser.
+In Docker, set `TZ` to an IANA timezone such as `Europe/Helsinki`. If a Compose
+setting uses `${TZ:-UTC}`, it falls back to UTC when `TZ` is unset or empty.
+
 ::: info
 **Scheduling Best Practices**
 
