@@ -18,6 +18,8 @@ permissions:
 
 jobs:
   call-reusable-release:
+    # Release Please publishes its own releases; avoid a duplicate for its tag push.
+    if: ${{ github.event_name != 'push' || github.actor != 'baragoon-backrest-release[bot]' }}
     uses: ./.github/workflows/reusable-release.yml
     with:
       snapshot: false
