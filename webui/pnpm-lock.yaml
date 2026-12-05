@@ -70,8 +70,8 @@ importers:
         specifier: 3.6.1
         version: 3.6.1
       '@inlang/cli':
-        specifier: 3.7.1
-        version: 3.7.1
+        specifier: 3.8.0
+        version: 3.8.0
       '@inlang/paraglide-js':
         specifier: 3.2.2
         version: 3.2.2(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.108.2)(tsx@4.23.15))
@@ -598,8 +598,8 @@ packages:
       '@modelcontextprotocol/sdk':
         optional: true
 
-  '@inlang/cli@3.7.1':
-    resolution: {integrity: sha512-HEXEI4mJ7pMkE4h/0VX0Cs1j1TFCcFSSe7e1G/Ra7H5U7lSMViVMb898vAD4/UZtOB479obSJydNcMuWf/S6Pw==}
+  '@inlang/cli@3.8.0':
+    resolution: {integrity: sha512-EGFlkDTd2UUYnblOs48smTlK6+axXb1JgO2acRwLRDvM+pFONA5sZH7r5HpEZ+A7+ZqKBXQzdkxsRAwNLoWXqA==}
     engines: {node: '>=20.3.0'}
     hasBin: true
 
@@ -3556,7 +3556,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@inlang/cli@3.7.1':
+  '@inlang/cli@3.8.0':
     dependencies:
       '@inlang/sdk': 4.3.0
       esbuild-wasm: 0.19.12
