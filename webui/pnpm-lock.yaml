@@ -70,8 +70,8 @@ importers:
         specifier: 3.7.0
         version: 3.7.0
       '@inlang/cli':
-        specifier: 3.8.0
-        version: 3.8.0
+        specifier: 3.9.0
+        version: 3.9.0
       '@inlang/paraglide-js':
         specifier: 3.2.2
         version: 3.2.2(typescript@7.0.2)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.108.2)(tsx@4.23.15))
@@ -598,8 +598,8 @@ packages:
       '@modelcontextprotocol/sdk':
         optional: true
 
-  '@inlang/cli@3.8.0':
-    resolution: {integrity: sha512-EGFlkDTd2UUYnblOs48smTlK6+axXb1JgO2acRwLRDvM+pFONA5sZH7r5HpEZ+A7+ZqKBXQzdkxsRAwNLoWXqA==}
+  '@inlang/cli@3.9.0':
+    resolution: {integrity: sha512-HglsNjBmys0CQxGNUgO2InXad3GohGzZr7H0ekdA+5rM2Z7aw8D9Ovj7wH3j8VnbWUVMJihtYTNLLCe88f82Sg==}
     engines: {node: '>=20.3.0'}
     hasBin: true
 
@@ -617,10 +617,6 @@ packages:
 
   '@inlang/recommend-sherlock@0.2.2':
     resolution: {integrity: sha512-HKhzE++z+G9ZhiQGChxIB7XJMdVhS93iyNSHWQeMdKrKxqfkLXXQXIV15xB11IvH7qeB00Cca+wtPmFIRwlsrA==}
-
-  '@inlang/sdk@4.3.0':
-    resolution: {integrity: sha512-ZPX9nqex9DglvMO9URpY6EtpwzUkTeArHZLcHx03hO+v6jsQPOtKgfki2nbgKEysfhJVMy0JDOAiax9zPZuF4w==}
-    engines: {node: '>=20.0.0'}
 
   '@inlang/sdk@4.3.1':
     resolution: {integrity: sha512-l44ZFnTrPXUbrjBKwuFdXtjhm15LarlvDtWG7sHaCkgiAT7Mx3IPbwgPtD+ULFg05nRTbRrfMPyg9UuKbPW11Q==}
@@ -3560,9 +3556,9 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@inlang/cli@3.8.0':
+  '@inlang/cli@3.9.0':
     dependencies:
-      '@inlang/sdk': 4.3.0
+      '@inlang/sdk': 4.3.1
       esbuild-wasm: 0.19.12
       open: 10.2.0
 
@@ -3586,13 +3582,6 @@ snapshots:
   '@inlang/recommend-sherlock@0.2.2':
     dependencies:
       comment-json: 4.6.2
-
-  '@inlang/sdk@4.3.0':
-    dependencies:
-      '@lix-js/sdk': 0.20.1
-      '@sinclair/typebox': 0.31.30
-      kysely: 0.28.20
-      uuid: 14.0.3
 
   '@inlang/sdk@4.3.1':
     dependencies:
