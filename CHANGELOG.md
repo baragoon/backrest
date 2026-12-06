@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.18.3](https://github.com/baragoon/backrest/compare/v1.18.2...v1.18.3) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update google.golang.org/genproto/googleapis/api digest to 22e8acf ([#171](https://github.com/baragoon/backrest/issues/171)) ([914d364](https://github.com/baragoon/backrest/commit/914d364fde0d1d2537ac1a7080e4d02b42c8bdd7))
+* **deps:** update google.golang.org/genproto/googleapis/api digest to 28d205f ([#168](https://github.com/baragoon/backrest/issues/168)) ([18402bd](https://github.com/baragoon/backrest/commit/18402bd89c9cfca2599af0e210b898b61bb65f60))
+* **deps:** update module golang.org/x/crypto to v0.60.0 ([#175](https://github.com/baragoon/backrest/issues/175)) ([3e1f67e](https://github.com/baragoon/backrest/commit/3e1f67eaa0bc8da50ce84897da7487c5a9e0f598))
+
 ## [1.18.2](https://github.com/baragoon/backrest/compare/v1.18.1...v1.18.2) (2026-12-01)
 
 
