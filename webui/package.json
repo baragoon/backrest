@@ -50,7 +50,7 @@
   "devDependencies": {
     "@google/genai": "3.7.0",
     "@inlang/cli": "3.9.0",
-    "@inlang/paraglide-js": "3.2.2",
+    "@inlang/paraglide-js": "3.5.0",
     "@inlang/sdk": "4.3.1",
     "@playwright/test": "1.65.2",
     "@testing-library/dom": "10.4.2",
