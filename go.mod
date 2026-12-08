@@ -21,7 +21,7 @@ require (
 	github.com/mattn/go-colorable v0.1.16
 	github.com/ncruces/go-sqlite3 v0.38.2
 	github.com/ncruces/zenity v0.10.15
-	github.com/nicholas-fedor/shoutrrr v0.25.1
+	github.com/nicholas-fedor/shoutrrr v0.26.0
 	github.com/pkg/sftp v1.13.13
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
@@ -45,7 +45,7 @@ require (
 	github.com/dchest/jsmin v1.0.0 // indirect
 	github.com/eclipse/paho.golang v0.24.0 // indirect
 	github.com/godbus/dbus/v5 v5.2.2 // indirect
-	github.com/gorilla/websocket v1.5.3 // indirect
+	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674 // indirect
 	github.com/hashicorp/errwrap v1.1.0 // indirect
 	github.com/josephspurrier/goversioninfo v1.7.0 // indirect
 	github.com/kr/fs v0.1.0 // indirect
