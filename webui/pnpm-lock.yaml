@@ -34,7 +34,7 @@ importers:
         version: 11.14.0(@types/react@19.3.3)(react@19.3.1)
       cronstrue:
         specifier: ^3.9.0
-        version: 3.61.0
+        version: 3.64.0
       cross-env:
         specifier: ^10.1.0
         version: 10.1.0
@@ -1955,8 +1955,8 @@ packages:
     resolution: {integrity: sha512-AdmX6xUzdNASswsFtmwSt7Vj8po9IuqXm0UXz7QKPuEUmPB4XyjGfaAr2PSuELMwkRMVH1EpIkX5bTZGRB3eCA==}
     engines: {node: '>=10'}
 
-  cronstrue@3.61.0:
-    resolution: {integrity: sha512-wROgOTlRM+uF3JlWdLt29/YyOuV0F/3jY6rZxvlP7esTZkKTimGcC3D9mChxMqt3wESKyBnMiGPPTpEH8H3wwQ==}
+  cronstrue@3.64.0:
+    resolution: {integrity: sha512-b2X8I645qhrPWt2xiolkUPOMpdaQjl68V+GOwONKf5ufVMHD7mEdW3OerB+qHz8LrJ+vMDx84maxW3bKExduEw==}
     hasBin: true
 
   cross-env@10.1.0:
@@ -5130,7 +5130,7 @@ snapshots:
       path-type: 4.0.0
       yaml: 1.10.3
 
-  cronstrue@3.61.0: {}
+  cronstrue@3.64.0: {}
 
   cross-env@10.1.0:
     dependencies:
