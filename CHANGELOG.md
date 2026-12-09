@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.18.4](https://github.com/baragoon/backrest/compare/v1.18.3...v1.18.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency motion to v15 ([#188](https://github.com/baragoon/backrest/issues/188)) ([83a64a5](https://github.com/baragoon/backrest/commit/83a64a5a08468643c840ce2f6771f52cf9557f93))
+* **deps:** update google.golang.org/genproto/googleapis/api digest to ec42e8b ([#190](https://github.com/baragoon/backrest/issues/190)) ([5315182](https://github.com/baragoon/backrest/commit/53151820c1ef087e108e17346f1294b30081310c))
+* **deps:** update module github.com/nicholas-fedor/shoutrrr to v0.26.0 ([#187](https://github.com/baragoon/backrest/issues/187)) ([8ae9b35](https://github.com/baragoon/backrest/commit/8ae9b35ea0d6f1743cc66e829196bba1eba9f014))
+* **deps:** update module golang.org/x/net to v0.64.0 ([#194](https://github.com/baragoon/backrest/issues/194)) ([c635b69](https://github.com/baragoon/backrest/commit/c635b69de52308951a386ae0030f19b9cb0458e5))
+
 ## [1.18.3](https://github.com/baragoon/backrest/compare/v1.18.2...v1.18.3) (2026-12-06)
 
 
