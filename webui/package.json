@@ -51,7 +51,7 @@
     "@google/genai": "3.8.0",
     "@inlang/cli": "3.9.1",
     "@inlang/paraglide-js": "3.5.0",
-    "@inlang/sdk": "4.3.1",
+    "@inlang/sdk": "4.3.2",
     "@playwright/test": "1.65.2",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "8.0.0",
