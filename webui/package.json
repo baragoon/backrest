@@ -48,7 +48,7 @@
     "packageExports": true
   },
   "devDependencies": {
-    "@google/genai": "3.7.0",
+    "@google/genai": "3.8.0",
     "@inlang/cli": "3.9.0",
     "@inlang/paraglide-js": "3.5.0",
     "@inlang/sdk": "4.3.1",
