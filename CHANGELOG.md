@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.18.5](https://github.com/baragoon/backrest/compare/v1.18.4...v1.18.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/ncruces/go-sqlite3 to v0.39.0 ([#203](https://github.com/baragoon/backrest/issues/203)) ([2a48c05](https://github.com/baragoon/backrest/commit/2a48c0501f74db870843a27d297d84de5ac0bf0c))
+* **deps:** update module golang.org/x/crypto to v0.61.0 ([#211](https://github.com/baragoon/backrest/issues/211)) ([2d649ed](https://github.com/baragoon/backrest/commit/2d649ed4d292440bfc79e158e9b65b5dd0e7f339))
+* **deps:** update module golang.org/x/net to v0.65.0 ([#212](https://github.com/baragoon/backrest/issues/212)) ([50c5c1d](https://github.com/baragoon/backrest/commit/50c5c1dc7cde8e6ee266a6db263ca08bd10a1edf))
+* **deps:** update module google.golang.org/grpc to v1.86.0 ([#195](https://github.com/baragoon/backrest/issues/195)) ([e75835d](https://github.com/baragoon/backrest/commit/e75835d1c67e00f3a83ce87a1f8673849b2883fc))
+
 ## [1.18.4](https://github.com/baragoon/backrest/compare/v1.18.3...v1.18.4) (2026-12-09)
 
 
