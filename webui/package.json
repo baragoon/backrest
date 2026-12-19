@@ -69,7 +69,7 @@
     "rimraf": "6.1.5",
     "rollup-plugin-visualizer": "7.3.0",
     "sass": "1.109.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2",
     "vite": "8.4.4",
     "vite-plugin-compression2": "2.5.4",
