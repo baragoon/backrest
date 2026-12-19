@@ -73,8 +73,8 @@ importers:
         specifier: 3.9.1
         version: 3.9.1
       '@inlang/paraglide-js':
-        specifier: 3.5.0
-        version: 3.5.0(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.109.0)(tsx@4.23.15))
+        specifier: 3.5.1
+        version: 3.5.1(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.109.0)(tsx@4.23.15))
       '@inlang/sdk':
         specifier: 4.3.2
         version: 4.3.2
@@ -603,8 +603,8 @@ packages:
     engines: {node: '>=20.3.0'}
     hasBin: true
 
-  '@inlang/paraglide-js@3.5.0':
-    resolution: {integrity: sha512-/Fu9qVrlUWBnN8l0IRqXJ+rlay8/KsL5sDkLTiM0rMhKW+HgFPaumDZUNwiC3UrHN6KoGoALFa3wlRYr99Wt1g==}
+  '@inlang/paraglide-js@3.5.1':
+    resolution: {integrity: sha512-zm5ybmb7LFY1K/6LwP4ePJ0BX0zrNH7+xqT4pv+Qsw1KE/IrMKoqLXl8K9YN3qQunD+wRXM+08nAWDjHfQ7ozw==}
     hasBin: true
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -3570,7 +3570,7 @@ snapshots:
       esbuild-wasm: 0.19.12
       open: 10.2.0
 
-  '@inlang/paraglide-js@3.5.0(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.109.0)(tsx@4.23.15))':
+  '@inlang/paraglide-js@3.5.1(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.109.0)(tsx@4.23.15))':
     dependencies:
       '@inlang/recommend-sherlock': 0.2.2
       '@inlang/sdk': 4.3.2
