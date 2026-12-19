@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.18.6](https://github.com/baragoon/backrest/compare/v1.18.5...v1.18.6) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#222](https://github.com/baragoon/backrest/issues/222)) ([f136e35](https://github.com/baragoon/backrest/commit/f136e35a7ae2f21ccd8f42c1250de75e968ccd84))
+* **deps:** update google.golang.org/genproto/googleapis/api digest to 5f09e1c ([#226](https://github.com/baragoon/backrest/issues/226)) ([c1030f4](https://github.com/baragoon/backrest/commit/c1030f443b92720c8a727ec11915bd55528309fe))
+* **deps:** update module github.com/nicholas-fedor/shoutrrr to v0.27.0 ([#241](https://github.com/baragoon/backrest/issues/241)) ([3226e05](https://github.com/baragoon/backrest/commit/3226e058d2d6b38c7004f20446b201d1c2e23141))
+* **deps:** update module golang.org/x/crypto to v0.62.0 ([#242](https://github.com/baragoon/backrest/issues/242)) ([292429c](https://github.com/baragoon/backrest/commit/292429ca3ac517020d55a71f807dd0efeabbd9a4))
+
 ## [1.18.5](https://github.com/baragoon/backrest/compare/v1.18.4...v1.18.5) (2026-12-12)
 
 
