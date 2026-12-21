@@ -67,8 +67,8 @@ importers:
         version: 3.11.3(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react-is@17.0.2)(react@19.3.1)(redux@5.0.1)
     devDependencies:
       '@google/genai':
-        specifier: 3.10.0
-        version: 3.10.0
+        specifier: 3.12.0
+        version: 3.12.0
       '@inlang/cli':
         specifier: 3.9.1
         version: 3.9.1
@@ -589,8 +589,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@google/genai@3.10.0':
-    resolution: {integrity: sha512-xO4h7tWdiF31qod070vzGdPgZOQl7RJGIGh3AJV0Qy3UpoQYDI0IEv4LaL6jRyC913I90dSYLEq05VUXBh471A==}
+  '@google/genai@3.12.0':
+    resolution: {integrity: sha512-q3R6b2ROsL2NBT+JJkYwGdLPgrdozU9JX7qZXBfjwKWX6M6+zLI7P37etxrbR9EIHOo9UR0+kVyrIrPUq/virg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@modelcontextprotocol/sdk': ^1.25.2
@@ -3553,7 +3553,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@google/genai@3.10.0':
+  '@google/genai@3.12.0':
     dependencies:
       google-auth-library: 10.9.1
       p-retry: 4.6.2
