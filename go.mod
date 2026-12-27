@@ -6,6 +6,7 @@ require (
 	al.essio.dev/pkg/shellescape v1.6.1
 	connectrpc.com/connect v1.21.1
 	fyne.io/systray v1.12.2
+	github.com/ProtonMail/go-crypto v1.5.2
 	github.com/djherbis/buffer v1.2.1
 	github.com/djherbis/nio/v3 v3.0.1
 	github.com/gofrs/flock v0.13.2
@@ -28,7 +29,6 @@ require (
 	github.com/vearutop/statigz v1.5.0
 	go.uber.org/zap v1.28.0
 	golang.org/x/crypto v0.62.0
-	golang.org/x/crypto/openpgp v0.1.0-deprecated
 	golang.org/x/net v0.65.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/sys v0.51.0
@@ -42,6 +42,7 @@ require (
 	github.com/akavel/rsrc v0.10.2 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
+	github.com/cloudflare/circl v1.6.3 // indirect
 	github.com/dchest/jsmin v1.0.0 // indirect
 	github.com/eclipse/paho.golang v0.24.0 // indirect
 	github.com/godbus/dbus/v5 v5.2.2 // indirect
