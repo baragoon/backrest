@@ -32,7 +32,6 @@ Built with Go, Backrest is distributed as a standalone, lightweight binary with 
   - Windows
   - FreeBSD
   - [Docker](https://github.com/baragoon/backrest/pkgs/container/backrest)
-  - [Docker](https://github.com/baragoon/backrest/pkgs/container/backrest)
 - **Backup Management**:
   - Import existing restic repositories
   - Cron-scheduled backups and maintenance (e.g. prune, check, forget, etc)
@@ -125,10 +124,9 @@ timezone data for named zones.
 ### Docker Compose
 
 ```yaml
-version: "3.8"
 services:
   backrest:
-    image: ghcr.io/baragoon/backrest:latest
+    image: ghcr.io/baragoon/backrest:v1.18.6 # x-release-please-version
     container_name: backrest
     hostname: backrest
     volumes:
@@ -149,20 +147,6 @@ services:
       - "9898:9898"
     restart: unless-stopped
 ```
-
-### Migrating from Docker Hub
-
-Docker Hub images no longer receive updates. In your Compose file, change
-`baragoon/backrest` to `ghcr.io/baragoon/backrest`, keeping your existing tag
-(for example, `latest` or `scratch`). Ensure your configuration and data are
-stored in bind mounts or volumes, then run:
-
-```sh
-docker compose pull backrest
-docker compose up -d --no-deps --force-recreate backrest
-```
-
-These commands recreate the container without removing its volumes.
 
 ### Migrating from Docker Hub
 
@@ -209,18 +193,12 @@ Download the Windows installer for your architecture from the [releases page](ht
 | `BACKREST_RESTIC_COMMAND` | Path to restic binary       | Defaults to a Backrest managed version of restic in `C:\Program Files\restic\restic-x.x.x` |
 | `XDG_CACHE_HOME`          | Path to the cache directory |                                                                                            |
 
-<!-- coderabbit-ai-generated:v1 -->
-
-<!-- coderabbit-ai-generated-section:v1:e592cb18e59f910199df5f4752813bf29a7358024ee334dd3b3b1f5a58604f69 -->
-
 ## Healthcheck address file locking
 
 Backrest stores healthcheck locks in a private subdirectory of its data directory on Linux and macOS, and in the user profile on Windows. Set `BACKREST_HEALTH_BIND_ADDRESS_LOCK_FILE` to use an existing operator controlled directory instead. If server processes from different accounts or with different data directories share an explicit `BACKREST_HEALTH_BIND_ADDRESS_FILE`, configure them with the same lock path and give each account read and write access to the regular lock file.
 
 # Development
 
-
-<!-- /coderabbit-ai-generated:v1 -->
 ## Contributing
 
 Contributions are welcome! See the [issues](https://github.com/baragoon/backrest/issues) or feel free to open a new issue to discuss a project. Beyond the core codebase, contributions to [documentation](https://garethgeorge.github.io/backrest/introduction/getting-started), [cookbooks](https://garethgeorge.github.io/backrest/cookbooks/command-hook-examples), and testing are always welcome.
@@ -241,13 +219,7 @@ All build dependencies are defined in `shell.nix` and can be activated automatic
 If you prefer not to use Nix, install the following manually:
 
 - [Go](https://go.dev/) 1.24 or greater
-<!-- coderabbit-ai-generated:v1 -->
-
-<!-- coderabbit-ai-generated-section:v1:8de5c9990ffccb7230da2648aa1f2dd5603f4bd704f29bfb553b138129f9e9cd -->
-
 - [Node.js](https://nodejs.org/en) 22.13.0 or greater and [pnpm](https://pnpm.io/) 11
-
-<!-- /coderabbit-ai-generated:v1 -->
 - [goreleaser](https://github.com/goreleaser/goreleaser) `go install github.com/goreleaser/goreleaser/v2@latest`
 
 **(Optional) To edit protobuf definitions:**
