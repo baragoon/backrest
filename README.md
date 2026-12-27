@@ -123,10 +123,11 @@ timezone data for named zones.
 
 ### Docker Compose
 
+<!-- x-release-please-start-version -->
 ```yaml
 services:
   backrest:
-    image: ghcr.io/baragoon/backrest:v1.18.8 # x-release-please-version
+    image: ghcr.io/baragoon/backrest:v1.18.8
     container_name: backrest
     hostname: backrest
     volumes:
@@ -147,6 +148,7 @@ services:
       - "9898:9898"
     restart: unless-stopped
 ```
+<!-- x-release-please-end -->
 
 ### Migrating from Docker Hub
 
