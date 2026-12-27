@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.18.8](https://github.com/baragoon/backrest/compare/v1.18.7...v1.18.8) (2026-12-27)
+
+
+### Bug Fixes
+
+* upgrade Alpine packages during image build ([9e00d70](https://github.com/baragoon/backrest/commit/9e00d70e18ec998a315845c2f34dddee49f1cc90))
+
 ## [1.18.7](https://github.com/baragoon/backrest/compare/v1.18.6...v1.18.7) (2026-12-27)
 
 
