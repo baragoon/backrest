@@ -1,5 +1,33 @@
 # Changelog
 
+## [1.18.7](https://github.com/baragoon/backrest/compare/v1.18.6...v1.18.7) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** update google.golang.org/genproto/googleapis/api digest to 6871568 ([#251](https://github.com/baragoon/backrest/issues/251)) ([e8c520d](https://github.com/baragoon/backrest/commit/e8c520d1d0cfa5c205be72c7bb30f580ec98cac8))
+* **deps:** update module github.com/nicholas-fedor/shoutrrr to v0.28.0 ([#259](https://github.com/baragoon/backrest/issues/259)) ([0eb2f51](https://github.com/baragoon/backrest/commit/0eb2f518a31701c56e8f74c5b0961d536a00cba2))
+
+
+### Miscellaneous Chores
+
+* add Scan Docker image with Trivy ([45a006e](https://github.com/baragoon/backrest/commit/45a006e06213b2d17b454518037132d0d811c6c4))
+* **deps:** update dependency @connectrpc/connect to v2.4.2 ([#254](https://github.com/baragoon/backrest/issues/254)) ([0de6884](https://github.com/baragoon/backrest/commit/0de6884b113cd7e3b3fb7019d9a00f5f5189b883))
+* **deps:** update dependency @connectrpc/connect-web to v2.4.2 ([#255](https://github.com/baragoon/backrest/issues/255)) ([a93591c](https://github.com/baragoon/backrest/commit/a93591ccfe57077158d3fa892a146f7047c6c7e5))
+* **deps:** update dependency @google/genai to v3.12.0 ([#244](https://github.com/baragoon/backrest/issues/244)) ([f791f54](https://github.com/baragoon/backrest/commit/f791f542216cd0ee5496b793b01d68b1ff7fcd80))
+* **deps:** update dependency @playwright/test to v1.66.1 ([#248](https://github.com/baragoon/backrest/issues/248)) ([ddb4030](https://github.com/baragoon/backrest/commit/ddb40306ecf5995705720d3ebd137f32820dd8ff))
+* **deps:** update dependency @vitejs/plugin-react to v6.4.0 ([#258](https://github.com/baragoon/backrest/issues/258)) ([bd5e59b](https://github.com/baragoon/backrest/commit/bd5e59b4d9cb07a5b9f35eb5c356d0dea5098a63))
+* **deps:** update dependency cronstrue to v3.71.0 ([#252](https://github.com/baragoon/backrest/issues/252)) ([2f74851](https://github.com/baragoon/backrest/commit/2f7485130a371d6ae44af2474355e51031809345))
+* **deps:** update dependency pnpm to v12.30.1 ([#246](https://github.com/baragoon/backrest/issues/246)) ([2fb74de](https://github.com/baragoon/backrest/commit/2fb74de93d38af4095f99d672a0eec3b3b39b388))
+* **deps:** update dependency rimraf to v6.1.6 ([#256](https://github.com/baragoon/backrest/issues/256)) ([5da8ca5](https://github.com/baragoon/backrest/commit/5da8ca5f6845f9091fd4347323bae63ea018b8ba))
+* **deps:** update dependency sass to v2 ([#247](https://github.com/baragoon/backrest/issues/247)) ([55eeca1](https://github.com/baragoon/backrest/commit/55eeca121be07c0cbcf1abc335938e14de5db43f))
+* **deps:** update dependency typescript to v7.1.2 ([#249](https://github.com/baragoon/backrest/issues/249)) ([a0efc53](https://github.com/baragoon/backrest/commit/a0efc53373957d238dd0f2ab32ee14c13893e2f3))
+* **deps:** update dependency vite to v8.4.6 ([#257](https://github.com/baragoon/backrest/issues/257)) ([1127483](https://github.com/baragoon/backrest/commit/1127483d34f34a04f9bb96fcb49cdee0dd41e6cc))
+* **deps:** update dependency vue to v3.5.48 ([#250](https://github.com/baragoon/backrest/issues/250)) ([0b8140c](https://github.com/baragoon/backrest/commit/0b8140cefede5b750a6e49657710447c8a6e6d34))
+* **deps:** update softprops/action-gh-release action to v3.1.1 ([#245](https://github.com/baragoon/backrest/issues/245)) ([a4551c2](https://github.com/baragoon/backrest/commit/a4551c2cd18ad8a70b657794ca076ba2bdf134ad))
+* remove semanticCommitType from renovate configuration ([e4adec6](https://github.com/baragoon/backrest/commit/e4adec6e8171f6f33ad955a58ee55d7b9ebe8ea7))
+* update release configuration and add manifest file ([dec6ff3](https://github.com/baragoon/backrest/commit/dec6ff3a3270d39217b266e38412022fd8310dc4))
+
 ## [1.18.6](https://github.com/baragoon/backrest/compare/v1.18.5...v1.18.6) (2026-12-19)
 
 
