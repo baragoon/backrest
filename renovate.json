@@ -5,7 +5,6 @@
     "config:best-practices",
     ":semanticCommits"
   ],
-  "semanticCommitType": "fix",
   "packageRules": [
     {
       "description": "Defer ConnectRPC major upgrades until generated Go clients are migrated",
