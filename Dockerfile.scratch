@@ -2,7 +2,7 @@
 
 # Stage 1: Dependencies (Alpine)
 FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS alpine
-RUN apk add --no-cache ca-certificates runit tini-static tzdata util-linux-misc
+RUN apk upgrade --no-cache && apk add --no-cache ca-certificates runit tini-static tzdata util-linux-misc
 RUN mkdir /tmp-orig
 RUN mkdir -p /priority-libs/lib && \
     cp -L /lib/ld-musl-*.so.1 /priority-libs/lib/
