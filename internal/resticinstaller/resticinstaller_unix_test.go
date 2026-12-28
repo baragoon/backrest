@@ -18,8 +18,8 @@ import (
 	"github.com/baragoon/backrest/internal/env"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zaptest/observer"
-	"golang.org/x/crypto/openpgp"
-	"golang.org/x/crypto/openpgp/armor"
+	"github.com/ProtonMail/go-crypto/openpgp"
+	"github.com/ProtonMail/go-crypto/openpgp/armor"
 )
 
 type roundTripFunc func(*http.Request) (*http.Response, error)
