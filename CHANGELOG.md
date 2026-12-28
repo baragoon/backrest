@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.18.9](https://github.com/baragoon/backrest/compare/v1.18.8...v1.18.9) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** replace deprecated openpgp with ProtonMail/go-crypto ([#263](https://github.com/baragoon/backrest/issues/263)) ([8aecb73](https://github.com/baragoon/backrest/commit/8aecb73ec924da908923e8ac36ea64431632e878))
+* **deps:** update module github.com/ncruces/go-sqlite3 to v0.39.1 ([#264](https://github.com/baragoon/backrest/issues/264)) ([a40d3a1](https://github.com/baragoon/backrest/commit/a40d3a13e53e06cbde4855553311690d11799bfd))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency pnpm to v12.31.0 ([#265](https://github.com/baragoon/backrest/issues/265)) ([9203d13](https://github.com/baragoon/backrest/commit/9203d1310d1b015bd8aedb8e90a7f183cba71f26))
+* **other:** pin trivy version on workflow and track with renovate ([8da41de](https://github.com/baragoon/backrest/commit/8da41de1b9a2cbee1eaa9959e79612f9fec4301d))
+
 ## [1.18.8](https://github.com/baragoon/backrest/compare/v1.18.7...v1.18.8) (2026-12-27)
 
 

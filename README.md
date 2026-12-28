@@ -127,7 +127,7 @@ timezone data for named zones.
 ```yaml
 services:
   backrest:
-    image: ghcr.io/baragoon/backrest:v1.18.8
+    image: ghcr.io/baragoon/backrest:v1.18.9
     container_name: backrest
     hostname: backrest
     volumes:
