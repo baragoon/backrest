@@ -14,8 +14,10 @@ on:
         default: ""
 
 permissions:
+  contents: read
   issues: write
   security-events: write
+
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -93,6 +95,9 @@ jobs:
     name: Scan published Docker image
     needs: goreleaser
     if: ${{ !inputs.snapshot }}
+    permissions:
+      contents: read
+      security-events: write
     uses: ./.github/workflows/trivy-scan.yml
     with:
       tag: ${{ inputs.tag || github.ref_name }}
