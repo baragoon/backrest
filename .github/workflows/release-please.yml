@@ -8,6 +8,7 @@ permissions:
   issues: write
   packages: write
   pull-requests: write
+  security-events: write
 
 name: Release Please
 
@@ -37,6 +38,7 @@ jobs:
       contents: write
       packages: write
       issues: write
+      security-events: write
     with:
       snapshot: false
       tag: ${{ needs.release-please.outputs.tag_name }}
