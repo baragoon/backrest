@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	al.essio.dev/pkg/shellescape v1.6.1
 	connectrpc.com/connect v1.21.1
-	fyne.io/systray v1.12.2
+	fyne.io/systray v1.12.3
 	github.com/ProtonMail/go-crypto v1.5.2
 	github.com/djherbis/buffer v1.2.1
 	github.com/djherbis/nio/v3 v3.0.1
