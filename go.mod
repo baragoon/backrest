@@ -21,7 +21,7 @@ require (
 	github.com/kballard/go-shellquote v0.0.0-20180428030007-95032a82bc51
 	github.com/mattn/go-colorable v0.1.16
 	github.com/ncruces/go-sqlite3 v0.39.1
-	github.com/ncruces/zenity v0.10.15
+	github.com/ncruces/zenity v0.10.16
 	github.com/nicholas-fedor/shoutrrr v0.29.0
 	github.com/pkg/sftp v1.13.13
 	github.com/prometheus/client_golang v1.25.0
@@ -60,11 +60,11 @@ require (
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.72.0 // indirect
 	github.com/prometheus/procfs v0.22.0 // indirect
-	github.com/randall77/makefat v0.0.0-20260406194835-1b91746796b7 // indirect
+	github.com/randall77/makefat v0.0.0-20261123224909-984af5037a54 // indirect
 	github.com/yuin/goldmark/v2 v2.2.1 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/image v0.44.0 // indirect
+	golang.org/x/image v0.49.0 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/term v0.49.0 // indirect
