@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.18.10](https://github.com/baragoon/backrest/compare/v1.18.9...v1.18.10) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update module fyne.io/systray to v1.12.3 ([#271](https://github.com/baragoon/backrest/issues/271)) ([5aeea33](https://github.com/baragoon/backrest/commit/5aeea33663311effe3737e9dbca53a9559afb256))
+* **deps:** update module github.com/ncruces/zenity to v0.10.16 ([#270](https://github.com/baragoon/backrest/issues/270)) ([305c0b8](https://github.com/baragoon/backrest/commit/305c0b89ca1c1038a87f830acc3393e605708c8a))
+* **deps:** update module github.com/nicholas-fedor/shoutrrr to v0.29.0 ([#267](https://github.com/baragoon/backrest/issues/267)) ([1c7f588](https://github.com/baragoon/backrest/commit/1c7f5885d4da36c681752e89609e38510414b348))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency motion to v15.0.4 ([#275](https://github.com/baragoon/backrest/issues/275)) ([9c90efa](https://github.com/baragoon/backrest/commit/9c90efad82dbbc0ae99345d2c21ac032600382e8))
+* **deps:** update dependency rimraf to v6.1.7 ([#272](https://github.com/baragoon/backrest/issues/272)) ([69b79c7](https://github.com/baragoon/backrest/commit/69b79c7e62ff6f2263e251ab11451084817bb10f))
+* **deps:** update dependency tsx to v4.23.18 ([#273](https://github.com/baragoon/backrest/issues/273)) ([2e9abc9](https://github.com/baragoon/backrest/commit/2e9abc9d2ae981f82534c4d8338df627f1b50380))
+* **deps:** update peter-evans/create-pull-request action to v8.1.5 ([#268](https://github.com/baragoon/backrest/issues/268)) ([d451e08](https://github.com/baragoon/backrest/commit/d451e08b73e5a63767e7b2048329df8b30198d96))
+* **deps:** update peter-evans/create-pull-request action to v8.1.7 ([#274](https://github.com/baragoon/backrest/issues/274)) ([9d592f6](https://github.com/baragoon/backrest/commit/9d592f63ab21da03e1c07a4c91373aea4ad1dbfb))
+
 ## [1.18.9](https://github.com/baragoon/backrest/compare/v1.18.8...v1.18.9) (2026-12-28)
 
 
